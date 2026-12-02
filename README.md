@@ -105,6 +105,3 @@ jupyter notebook notebook/ab_test_analysis.ipynb
 
 ---
 
-## Resume Claim
-
-> *"Ran two-proportion z-test (p=0.0016) and 10,000-iteration bootstrap analysis on a 90K-user mobile A/B experiment; identified a statistically significant Day-7 retention regression (−0.82 pp, −4.31% relative lift) masked by a non-significant Day-1 result; segmented the effect by engagement tier confirming impact on medium and high engagement cohorts; authored a stakeholder memo recommending against the gate change."*
